@@ -4,6 +4,7 @@
   <p><strong>Discord-style chat mockups for screenshots and video</strong><br>
   Макеты переписки в стиле Discord для скриншотов и видео</p>
   <p><a href="#english">🇬🇧 English</a>　·　<a href="#русский">🇷🇺 Русский</a></p>
+  <p><a href="https://texail.github.io/Chord/"><img src="./docs/open-chord.svg" width="216" height="52" alt="🚀 Open Chord"></a></p>
   <p><a href="https://github.com/Texail/Chord/raw/refs/heads/main/Chord.html"><strong>⬇️ Download Chord.html · Скачать Chord.html</strong></a></p>
 </div>
 
@@ -17,7 +18,7 @@ Write a conversation, choose the avatars and export the moment you want. Chord r
 
 ### 🚀 Make your first screenshot
 
-1. Download **[Chord.html](https://github.com/Texail/Chord/raw/refs/heads/main/Chord.html)** and open it in Chrome or Edge. The icon is built in.
+1. [Open Chord](https://texail.github.io/Chord/) in your browser. To work offline, download **[Chord.html](https://github.com/Texail/Chord/raw/refs/heads/main/Chord.html)** and open it in Chrome or Edge. The icon is built in.
 2. Under **Templates**, choose **In the lobby · EN** and click **Apply**. To start from scratch, click **Add first message**.
 3. Click a message in the preview to edit its author, avatar, timestamp or text. **Add images** accepts several files at once. Use the arrows to reorder them.
 4. Choose the canvas width and scale, then click **Save PNG** or **Copy PNG**.
@@ -50,7 +51,7 @@ Choose a folder to save the frames in a new subfolder. Leave it unset to get a Z
 
 ### 🚀 Первый скриншот
 
-1. Скачайте **[Chord.html](https://github.com/Texail/Chord/raw/refs/heads/main/Chord.html)** и откройте файл в Chrome или Edge. Иконка уже встроена.
+1. [Откройте Chord](https://texail.github.io/Chord/) в браузере. Для работы без интернета скачайте **[Chord.html](https://github.com/Texail/Chord/raw/refs/heads/main/Chord.html)** и откройте файл в Chrome или Edge. Иконка уже встроена.
 2. В разделе **Шаблоны** выберите **В лобби · EN** и нажмите **Применить**. Для нового диалога нажмите **Первое сообщение**.
 3. Нажмите на реплику в предпросмотре, чтобы изменить ник, аватарку, время или текст. Кнопка **Добавить изображения** позволяет выбрать несколько файлов сразу. Стрелками можно менять их порядок.
 4. Задайте ширину холста и масштаб, затем нажмите **Сохранить PNG** или **Копировать PNG**.
